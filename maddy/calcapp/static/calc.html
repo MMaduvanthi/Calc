@@ -1,0 +1,55 @@
+<html>
+<head>
+    <title>Calculator</title>
+    <link rel="stylesheet" href="cal.css">
+</head>
+<body>
+
+    <center>
+        <h1>CALCULATOR</h1>
+        <h2>MADUVANTHI M (26004344)</h2>
+    </center>
+
+    <div class="container">
+
+        <input type="text" id="display" readonly>
+
+        <div class="parent">
+            <button class='clear' onclick="Clear()">C</button>
+            <button onclick="Delete()">DEL</button>
+            <button onclick="Append('/')">/</button>
+            <button onclick="Append('*')">X</button>
+        </div>
+
+        <div class="parent">
+            <button onclick="Append('7')">7</button>
+            <button onclick="Append('8')">8</button>
+            <button onclick="Append('9')">9</button>
+            <button onclick="Append('-')">-</button>
+        </div>
+
+        <div class="parent">
+            <button onclick="Append('4')">4</button>
+            <button onclick="Append('5')">5</button>
+            <button onclick="Append('6')">6</button>
+            <button onclick="Append('+')">+</button>
+        </div>
+
+        <div class="parent">
+            <button onclick="Append('1')">1</button>
+            <button onclick="Append('2')">2</button>
+            <button onclick="Append('3')">3</button>
+            <button onclick="Append('.')">.</button>
+        </div>
+
+        <div class="parent">
+            <button onclick="Append('0')">0</button>
+            <button class="equal" onclick="Result()">=</button>
+        </div>
+
+    </div>
+
+    <script src="cal.js"></script>
+
+</body>
+</html>
